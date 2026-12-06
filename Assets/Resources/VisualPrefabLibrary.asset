@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 734b46f5fc764072b0afb5ec6e564c57, type: 3}
+  m_Name: VisualPrefabLibrary
+  m_EditorClassIdentifier: 
+  rifle: {fileID: 2116511302257506394, guid: 840c9fe424a57b644a700176f4598e2a, type: 3}
+  sniper: {fileID: 8749856570398470088, guid: 5ba3ce0295d0d624392f89325dd3ba49, type: 3}
+  grenade: {fileID: 6388700793719444898, guid: 239e0921e06f6d943a69b4d256c22c73, type: 3}
+  flamethrower: {fileID: 4133149577766543850, guid: f6ca736bc385b9a46a1f5cb94d322047, type: 3}
+  machineGun: {fileID: 3630395543578748377, guid: d9027df6fd00b2c498d4e77359a15024, type: 3}
+  mortar: {fileID: 2513140587981858375, guid: 207ad3a23e457be4691effb9fc7fbbd7, type: 3}
+  searchlight: {fileID: 2163017861431545650, guid: 953d6df4f6142b845b308b54532f8d97, type: 3}
+  medic: {fileID: 671604537620761053, guid: 8e9c461e656e9c74f9dc8fdfe3da1244, type: 3}
+  recruitment: {fileID: 1307146661906264998, guid: c0d33cd37b21a674ca3a1bdbdbf66914, type: 3}
+  engineering: {fileID: 5137999326613901899, guid: 957b16a67c1a74641aade5c396a82800, type: 3}
+  supply: {fileID: 7159558700408849039, guid: 3dd796e0c527d8e4485f488a6e5f7663, type: 3}
+  barricade: {fileID: 6814943931812929448, guid: 270e598c1ca514242a57390bcecfc603, type: 3}
+  barbedWire: {fileID: 7775524627772612897, guid: f6d5587ac1eb9b74cb40f4d94aa2f2c3, type: 3}
+  airfield: {fileID: 4439157798547012525, guid: 38fc855e8649f3d48a236fdd6f257ce9, type: 3}
+  aircraft: {fileID: 2537253332066246153, guid: f0860466842948648a209db86405468e, type: 3}
+  armory: {fileID: 5971994731254166072, guid: 42dc288f0e15d234084db676cd7563c1, type: 3}
+  tank: {fileID: 1437509006054513746, guid: 03354b19026d7c84394dffcb0ccb5cda, type: 3}
+  headquarters: {fileID: 5370057033395934459, guid: 5320b049f9730a94ebab84f023516b08, type: 3}
+  zombie: {fileID: 8947296628998080399, guid: 2a166d30c047a6f4195a3af7a8241962, type: 3}
+  breachBeast: {fileID: 8947296628998080399, guid: ba7315c754fb4ce8a2835d5aa20ed32a, type: 3}
+  spewer: {fileID: 8947296628998080399, guid: b5c2b4427eb34462aa1a0825814fe6b5, type: 3}
+  stealthStalker: {fileID: 8947296628998080399, guid: feb125312d4b49e2a072fb9021cd0089, type: 3}
+  researchLab: {fileID: 5137999326613901899, guid: 566d3c0e752b4710ab97491fd22d1734, type: 3}
+  swarmLord: {fileID: 8600000000000000000, guid: 8d21e44481644c9886f193b1444a0519, type: 3}
+  swarmEmperor: {fileID: 8600000000000000000, guid: a259f45668be41f1b2b5f5aa3d970cfb, type: 3}
